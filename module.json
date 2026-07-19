@@ -3,6 +3,9 @@
   "title": "MK PF2e Exploration Activities",
   "description": "Turns a posted PF2e exploration activity into a visible, green exploration Effect on the acting character and token.",
   "version": "0.1.0",
+  "url": "https://github.com/fchrysoulas/MK-pf2e-exploration-activities",
+  "manifest": "https://github.com/fchrysoulas/MK-pf2e-exploration-activities/releases/latest/download/module.json",
+  "download": "https://github.com/fchrysoulas/MK-pf2e-exploration-activities/releases/download/v0.1.0/mk-pf2e-exploration-activities.zip",
   "authors": [
     {
       "name": "Mikrokouneli"
