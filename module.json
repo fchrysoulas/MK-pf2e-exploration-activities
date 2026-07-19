@@ -1,0 +1,39 @@
+{
+  "id": "mk-pf2e-exploration-activities",
+  "title": "MK PF2e Exploration Activities",
+  "description": "Turns a posted PF2e exploration activity into a visible, green exploration Effect on the acting character and token.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Mikrokouneli"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13.348",
+    "verified": "13.351",
+    "maximum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "7.12.0",
+          "verified": "7.12.2",
+          "maximum": "7.12.2"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}

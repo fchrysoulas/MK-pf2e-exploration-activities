@@ -1,0 +1,10 @@
+{
+  "MKPF2EEA.Settings.SameClickClears.Name": "Clicking the same activity clears it",
+  "MKPF2EEA.Settings.SameClickClears.Hint": "When enabled, posting the character's current exploration activity again removes its Effect instead of recreating it.",
+  "MKPF2EEA.Settings.ShowNotifications.Name": "Show activity notifications",
+  "MKPF2EEA.Settings.ShowNotifications.Hint": "Show a small notification when an exploration activity is set or cleared.",
+  "MKPF2EEA.Notification.Set": "{actor}: exploration activity set to {activity}.",
+  "MKPF2EEA.Notification.Cleared": "{actor}: exploration activity cleared.",
+  "MKPF2EEA.Notification.NoPermission": "You do not have permission to change Effects on {actor}.",
+  "MKPF2EEA.Notification.WrongSystem": "MK PF2e Exploration Activities requires Pathfinder Second Edition. The current system is {system}."
+}
