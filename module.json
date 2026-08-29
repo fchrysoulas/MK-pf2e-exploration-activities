@@ -16,6 +16,30 @@
     "verified": "13.351",
     "maximum": "13"
   },
+  "flags": {
+    "mk-module-hub": {
+      "schemaVersion": 1,
+      "category": "game-mechanics",
+      "status": "experimental",
+      "icon": "fa-solid fa-person-walking",
+      "summary": "Turns a posted PF2e exploration activity into a visible, green exploration Effect on the acting character and token.",
+      "tags": [
+        "PF2e",
+        "Exploration",
+        "Activities",
+        "Effects",
+        "Tokens",
+        "Chat Cards"
+      ],
+      "features": [
+        "Detect posted PF2e exploration activity cards",
+        "Show the active activity as a visible green Effect",
+        "Highlight the acting character and token",
+        "Support core PF2e exploration activities",
+        "Optional clear-on-repeat and activity notifications"
+      ]
+    }
+  },
   "relationships": {
     "systems": [
       {
